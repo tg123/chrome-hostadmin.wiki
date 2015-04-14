@@ -1,0 +1,8 @@
+Welcome to the chrome-hostadmin wiki!
+{"item_list":[{"ship_id":619,"num":1,"sliver":12000,"status":1},
+
+{"ship_id":5,"num":1,"sliver":300,"status"
+:1},{"ship_id":9,"num":1,"sliver":300,"status":1},
+
+{"item_id":620,"num":3,"sliver":48000,"status":1}],"start_time"
+:1428972804,"end_time":1429001604,"success":true,"newtask":null,"reward":{"sliver":20000}}
